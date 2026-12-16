@@ -1,11 +1,10 @@
 {
-  "versionCode": 13,
-  "versionName": "1.4.8",
-  "apk": "BoraJogar-1.4.8.apk",
+  "versionCode": 14,
+  "versionName": "1.4.9",
+  "apk": "BoraJogar-1.4.9.apk",
   "size": 1558296,
   "notas": [
-    "Mais: a linha de esconder jogos da Tela inicial ficou do tamanho das outras.",
-    "Início: o tempo jogado hoje virou uma linha pequena junto do perfil e da caixa.",
-    "Ver a semana, nessa linha, abre o gráfico do tempo de jogo."
+    "Mais: saiu a linha de esconder jogos da Tela inicial.",
+    "Para esconder jogos, use as configurações da Tela inicial do celular."
   ]
 }
