@@ -1,11 +1,11 @@
 {
-  "versionCode": 12,
-  "versionName": "1.4.7",
-  "apk": "BoraJogar-1.4.7.apk",
+  "versionCode": 13,
+  "versionName": "1.4.8",
+  "apk": "BoraJogar-1.4.8.apk",
   "size": 1558296,
   "notas": [
-    "Tema: Escuro, Claro ou Igual ao celular, em Mais > Ajustes > Tema.",
-    "A lupa saiu da barra de baixo e foi para o lado dos ícones de Meus jogos.",
-    "O número de jogos agora fica na linha da ordem, à direita."
+    "Mais: a linha de esconder jogos da Tela inicial ficou do tamanho das outras.",
+    "Início: o tempo jogado hoje virou uma linha pequena junto do perfil e da caixa.",
+    "Ver a semana, nessa linha, abre o gráfico do tempo de jogo."
   ]
 }
