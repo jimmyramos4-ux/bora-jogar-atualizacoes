@@ -1,9 +1,11 @@
 {
-  "versionCode": 11,
-  "versionName": "1.4.6",
-  "apk": "BoraJogar-1.4.6.apk",
+  "versionCode": 12,
+  "versionName": "1.4.7",
+  "apk": "BoraJogar-1.4.7.apk",
+  "size": 1558296,
   "notas": [
-    "Atualização pelo próprio app: o Bora Jogar! avisa quando sai versão nova e instala por cima.",
-    "Mais > Procurar atualização, e a chave Procurar atualização sozinho (uma vez por dia)."
+    "Tema: Escuro, Claro ou Igual ao celular, em Mais > Ajustes > Tema.",
+    "A lupa saiu da barra de baixo e foi para o lado dos ícones de Meus jogos.",
+    "O número de jogos agora fica na linha da ordem, à direita."
   ]
 }
