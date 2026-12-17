@@ -1,10 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "1.6.0",
-  "apk": "BoraJogar-1.6.0.apk",
+  "versionCode": 17,
+  "versionName": "1.6.1",
+  "apk": "BoraJogar-1.6.1.apk",
   "size": 1591064,
   "notas": [
-    "A aba Coleções virou Comunidade: um mural de prints e conquistas, que abre em breve.",
-    "Suas coleções agora são filtros em Meus jogos, no Início."
+    "Correção: o botão Postar na comunidade volta a aparecer quando você marca uma conquista."
   ]
 }
