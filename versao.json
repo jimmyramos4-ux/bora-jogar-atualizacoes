@@ -1,10 +1,10 @@
 {
-  "versionCode": 15,
-  "versionName": "1.5.0",
-  "apk": "BoraJogar-1.5.0.apk",
-  "size": 1562392,
+  "versionCode": 16,
+  "versionName": "1.6.0",
+  "apk": "BoraJogar-1.6.0.apk",
+  "size": 1591064,
   "notas": [
-    "As caixas viraram ovos que racham com as suas horas de jogo.",
-    "Quando o ovo fica pronto, toque nele várias vezes até quebrar e ganhar a surpresa."
+    "A aba Coleções virou Comunidade: um mural de prints e conquistas, que abre em breve.",
+    "Suas coleções agora são filtros em Meus jogos, no Início."
   ]
 }
