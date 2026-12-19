@@ -1,9 +1,10 @@
 {
-  "versionCode": 17,
-  "versionName": "1.6.1",
-  "apk": "BoraJogar-1.6.1.apk",
+  "versionCode": 18,
+  "versionName": "1.6.2",
+  "apk": "BoraJogar-1.6.2.apk",
   "size": 1591064,
   "notas": [
-    "Correção: o botão Postar na comunidade volta a aparecer quando você marca uma conquista."
+    "Novo post: agora aparecem também os prints recentes do celular, mais novos primeiro.",
+    "A lista de prints recarrega quando você volta do jogo e tem o botão Atualizar."
   ]
 }
